@@ -6,6 +6,7 @@ Repository public dùng chung để xuất bản trang chính sách quyền riê
 
 - Trang chủ: https://onetwoten.github.io/doct-privacy/
 - Chính sách quyền riêng tư Lịch Âm Việt: https://onetwoten.github.io/doct-privacy/lich-am/privacy-policy.html
+- Điều khoản dịch vụ Lịch Âm Việt: https://onetwoten.github.io/doct-privacy/lich-am/terms-of-service.html
 
 ## Bật GitHub Pages
 
@@ -15,7 +16,7 @@ Vào **Settings → Pages → Build and deployment → Deploy from a branch**, c
 
 1. Tạo thư mục mới, ví dụ `ten-ung-dung/`.
 2. Thêm file `privacy-policy.html` và nội dung chính sách phù hợp với dữ liệu/SDK thực tế của ứng dụng đó.
-3. Thêm liên kết đến trang vào `index.html` ở gốc.
+3. Bổ sung file `terms-of-service.html` nếu cần. Thêm liên kết đến các trang vào `index.html` ở gốc.
 4. Cập nhật ngày hiệu lực và nội dung khi hoạt động xử lý dữ liệu thay đổi.
 
 ## Lưu ý
